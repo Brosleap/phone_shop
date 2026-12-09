@@ -1,0 +1,29 @@
+name: phone_shop
+description: Phone shop management app (stock, POS, reports).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  sqflite: ^2.3.3
+  sqflite_common: any
+  sqflite_common_ffi: ^2.4.7
+  path: ^1.9.0
+  shared_preferences: ^2.2.3
+  crypto: ^3.0.3
+  pdf: ^3.11.0
+  printing: ^5.13.0
+
+  material_ui: any
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
